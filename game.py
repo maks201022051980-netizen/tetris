@@ -134,7 +134,7 @@ def main():
     game = Tetris(nn_model)
     
     # Ускорим бота, чтобы смотреть было интереснее
-    fall_speed = 50 if nn_model else 500 
+    fall_speed = 50 if nn_model else 50 
     last_fall = pygame.time.get_ticks()
 
     while not game.game_over:
